@@ -1,0 +1,159 @@
+.App {
+  text-align: center;
+}
+ 
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+ 
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+ 
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+ 
+.App-link {
+  color: #61dafb;
+}
+ 
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+ 
+/* Dashboard styles */
+.app-sidebar {
+  background: #1f2629;
+  color: #fff;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  box-sizing: border-box;
+}
+.app-sidebar .nav-link {
+  color: #9fc5ff;
+  padding-left: 0.6rem;
+}
+.app-sidebar .nav-link.active, .app-sidebar .nav-link:hover {
+  background: transparent;
+  color: #1e90ff;
+}
+.app-sidebar .rounded-circle {
+  background: #6c757d !important;
+}
+.btn-logout {
+  background: #0d6efd;
+  border: none;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.btn-logout:hover { background: #0b5ed7; color: #ffffff; }
+ 
+.top-header {
+  background: #ffd43b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+.top-header .input-group .form-control {
+  border-radius: 4px 0 0 4px;
+}
+ 
+/* Form card center layout to match design */
+.form-card {
+  max-width: 980px;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+ 
+.create-actions .btn-create {
+  background: #f0b429;
+  border-color: #f0b429;
+  color: #111;
+  padding: 8px 20px;
+  border-radius: 6px;
+}
+.create-actions .btn-reset {
+  background: transparent;
+  border: 1px solid #f0b429;
+  color: #f0b429;
+  padding: 6px 16px;
+  border-radius: 6px;
+}
+ 
+.top-header { padding: 12px 20px; }
+.top-header .fw-semibold { font-weight: 700; }
+ 
+.issue-detail-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 12px 0;
+}
+ 
+.detail-right-card { border: 1px solid rgba(0,0,0,0.06); }
+ 
+.kanban-column .card { margin-bottom: 8px; }
+.kanban-column .fw-semibold { font-size: 0.9rem; }
+.issue-badge { font-size: 0.7rem; }
+ 
+/* Center area background */
+.workspace {
+  background: #f6f7f8;
+  flex: 1 1 auto;
+  overflow: auto;
+}
+ 
+/* NavBar and Sidebar merged styles (previously NavBar.css) */
+.top-header{background:#c7cb51 !important;box-shadow:inset 0 -1px 0 rgba(0,0,0,0.06)}
+.top-header .input-group .form-control{border-radius:20px 0 0 20px;border-right:0}
+.top-header .input-group .input-group-text{background:#f6bf12;border-radius:0 20px 20px 0;border-left:0}
+.top-header .fw-semibold{font-weight:700;color:#0a2530}
+ 
+.app-sidebar{background:#172226;color:#fff; height:100vh}
+.app-sidebar .rounded-circle{background:linear-gradient(135deg,#2bb6b4,#2d7c7b)}
+.app-sidebar .nav-link{color:#ffd57e}
+.app-sidebar .nav-link.active{background:transparent;color:#fff;font-weight:600}
+.app-sidebar .nav-link .nav-icon{display:inline-block;width:22px;text-align:center;margin-right:8px}
+.app-sidebar .btn-logout{background:#0d6efd;border:none;color:#ffffff;font-weight:600}
+.app-sidebar .btn-logout:hover{background:#0b5ed7;color:#ffffff}
+ 
+.its-column-header{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;margin-bottom:8px;border-radius:4px 4px 0 0;background:#f3f3f3;border:1px solid #e9e9e9}
+ 
+/* small helper for yellow header search input to match mock */
+.top-header .input-group-text{font-size:14px}
+ 
+@media (max-width:768px){
+  .top-header .input-group{max-width:260px}
+}
+ 
+/* Column count pill and column body used by Owner and Assignee dashboards */
+.its-column-count{background:#fff;padding:6px 10px;border-radius:14px;border:1px solid #ddd;font-size:13px}
+.its-column-body{padding:8px}
+ 
+/* colored top accents for columns */
+.its-col-0{border-top:6px solid #e74c3c}
+.its-col-1{border-top:6px solid #f1c40f}
+.its-col-2{border-top:6px solid #3498db}
+.its-col-3{border-top:6px solid #2ecc71}
+ 
